@@ -25,9 +25,9 @@ If enabled, a turn indicates that 30 minutes has passed. The first 30 minutes, t
 
 Display or hide the dial on the watchface
 
-| enabled                                  | disabled                                |
-| ---------------------------------------- | --------------------------------------- |
-| ![display dial enabled](img/dial-on.png) |  ![display dial disabled](img/ref.png)  |
+| disabled                                | enabled                                  |
+| --------------------------------------- | ---------------------------------------- |
+|  ![display dial disabled](img/ref.png)  | ![display dial enabled](img/dial-on.png) |
 
 ## `Minutes Size`
 
