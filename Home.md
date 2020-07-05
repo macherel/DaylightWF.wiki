@@ -58,5 +58,5 @@ You can change forground and background color using predefied colors.
 | Green         | ![](img/c14.png) | ![](img/c24.png) | ![](img/c34.png) | ![](img/c44.png) | ![](img/c54.png) |
 | Red           | ![](img/c15.png) | ![](img/c25.png) | ![](img/c35.png) | ![](img/c45.png) | ![](img/c55.png) |
 
-You can also choos `custom` color and then enter color code below.
+You can also choose `custom` color and then enter color code below.
 You can found color code using `Code HEX` from here : [http://www.proftnj.com/RGB3.htm](http://www.proftnj.com/RGB3.htm)
