@@ -25,26 +25,29 @@ If enabled, a turn indicates that 30 minutes has passed. The first 30 minutes, t
 
 Display or hide the dial on the watchface
 
-| disabled                                | enabled                                  |
-| --------------------------------------- | ---------------------------------------- |
-|  ![display dial disabled](img/ref.png)  | ![display dial enabled](img/dial-on.png) |
+| disabled                                   | enabled                                  |
+| ------------------------------------------ | ---------------------------------------- |
+| ![display dial disabled](img/dial-off.png) | ![display dial enabled](img/dial-on.png) |
 
 ## `Minutes Size`
 
 Display or hide the dial on the watchface
 
-| 0                           | 3                            | 10                      | 25                             |
-| --------------------------- | ---------------------------- | ----------------------- | ------------------------------ |
-| ![size 0](img/minute-0.png) | ![size 3](img/minute-3.png)  | ![size 10](img/ref.png) | ![size 25](img/minute-25.png)  |
+| 0                           | 3                            | 10                            | 25                             |
+| --------------------------- | ---------------------------- | ----------------------------- | ------------------------------ |
+| ![size 0](img/minute-0.png) | ![size 3](img/minute-3.png)  | ![size 10](img/minute-10.png) | ![size 25](img/minute-25.png)  |
 
+## `Battery details`
 
-## `Display battery`
+Display the state of charge(SoC) of your watch and additionnal helping cicle
 
-Display the state of charge of your watch
-
-| disabled                 | 100%                 | 80%                    | 50%                    | 10%                    |
-| ------------------------ | -------------------- | ---------------------- | ---------------------- | ---------------------- |
-| ![disabled](img/ref.png) | ![100%](img/ref.png) | ![80%](img/soc-80.png) | ![50%](img/soc-50.png) | ![10%](img/soc-10.png) |
+| Battery details \ SoC | 100%                      | 80%                     | 50%                     | 10%                     |
+| --------------------- | ------------------------- | ----------------------- | ----------------------- | ----------------------- |
+| 0                     | ![100%](img/soc0.png)     | ![80%](img/soc0.png)    | ![50%](img/soc0.png)    | ![10%](img/soc0.png)    |
+| 1                     | ![100%](img/soc1-100.png) | ![80%](img/soc1-80.png) | ![50%](img/soc1-50.png) | ![10%](img/soc1-10.png) |
+| 2                     | ![100%](img/soc2-100.png) | ![80%](img/soc2-80.png) | ![50%](img/soc2-50.png) | ![10%](img/soc2-10.png) |
+| 3                     | ![100%](img/soc3-100.png) | ![80%](img/soc3-80.png) | ![50%](img/soc3-50.png) | ![10%](img/soc3-10.png) |
+| 4                     | ![100%](img/soc4-100.png) | ![80%](img/soc4-80.png) | ![50%](img/soc4-50.png) | ![10%](img/soc4-10.png) |
 
 ## `Display date`
 
