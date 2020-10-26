@@ -46,6 +46,14 @@ Display the state of charge of your watch
 | ------------------------ | -------------------- | ---------------------- | ---------------------- | ---------------------- |
 | ![disabled](img/ref.png) | ![100%](img/ref.png) | ![80%](img/soc-80.png) | ![50%](img/soc-50.png) | ![10%](img/soc-10.png) |
 
+## `Display date`
+
+Display the current date
+
+| disabled                 | MM/DD                      | MMM DD                      | DD/MM                      | DD MMM                  |
+| ------------------------ | -------------------------- | --------------------------- | -------------------------- | ----------------------- |
+| ![no date](img/date.png) | ![MM/DD](img/date1022.png) | ![MM DDD](img/date1031.png) | ![DD/MM](img/date2022.png) | ![DD MMM](img/date2031.png) |
+
 ## Colors
 
 You can change forground and background color using predefied colors.
